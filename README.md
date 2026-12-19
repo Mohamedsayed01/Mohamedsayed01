@@ -1,16 +1,46 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Mohamedsayed01/Mohamedsayed01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Mohamed Sayed 👋
 
-Here are some ideas to get you started:
+### AI Engineer · Cairo, Egypt
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Email](https://img.shields.io/badge/Email-mosayedms123%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:mosayedms123@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m0hamed-sayed)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Mez01-FFD21E?logoColor=black)](https://huggingface.co/Mez01)
+[![Kaggle](https://img.shields.io/badge/Kaggle-Profile-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/mohamedsayed12)
+
+</div>
+
+---
+
+I design, train and deploy end-to-end **Machine Learning and Deep Learning** systems, from data preprocessing and model training to production inference on web and mobile. I also teach AI and mentor students through full-cycle capstone projects.
+
+## 🔭 Featured work
+
+- **[DermaScan](https://github.com/Mohamedsayed01/DermaScan)**: AI-assisted skin screening web app with accounts, prediction history, a Gemini-powered assistant, and a model served on Hugging Face Spaces.
+- **Eye Disease Classification** (graduation project): ResNet50 CNN behind a Flutter mobile app, hosted on Hugging Face. Recognized as the best graduation project in the department.
+- **Pneumonia Detection from Chest X-Rays**: TensorFlow/Keras CNN integrated with a FastAPI backend and a Flutter app.
+- **Face Emotion Classification**: 92%+ accuracy, deployed with FastAPI and Flutter.
+- **Lung Disease Detection**: over 90% accuracy, delivered as a production model.
+
+## 🛠 Tech stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?logoColor=black)
+
+**Focus areas:** computer vision · deep learning · applied ML for healthcare · model deployment
+
+## 📫 Let's connect
+
+- **LinkedIn:** [linkedin.com/in/m0hamed-sayed](https://www.linkedin.com/in/m0hamed-sayed)
+- **Hugging Face:** [huggingface.co/Mez01](https://huggingface.co/Mez01)
+- **Kaggle:** [kaggle.com/mohamedsayed12](https://www.kaggle.com/mohamedsayed12)
+- **Email:** [mosayedms123@gmail.com](mailto:mosayedms123@gmail.com)
