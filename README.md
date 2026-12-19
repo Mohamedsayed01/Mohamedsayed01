@@ -68,6 +68,7 @@ I design, train and deploy end-to-end **Machine Learning and Deep Learning** sys
 ## 🎓 Education & Training
 
 - **B.Sc. Computer Science & Artificial Intelligence**, Arab Open University Egypt (2021–2025)
+- **Graduate**, The Open University (UK)
 - **AI Training**, NTI & Huawei (2024–2025)
 - **Deep Learning for Computer Vision**, National Telecommunication Institute (2025)
 - **Machine Learning**, National Telecommunication Institute (2024–2025)
