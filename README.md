@@ -40,8 +40,9 @@ I design, train and deploy end-to-end **Machine Learning and Deep Learning** sys
 | **Mental Health Chatbot** | Conversational assistant with a FastAPI backend | TensorFlow/PyTorch, FastAPI | On request |
 | **Recipe Suggestion Chatbot** | Chatbot that suggests recipes | TensorFlow/PyTorch, FastAPI | On request |
 | **Marshmallow Type Classification** | Image classifier deployed with FastAPI and Flutter | TensorFlow/PyTorch, Flutter | On request |
-
-**Also:** [Mini RAG Project](https://github.com/Mohamedsayed01/mini-Rag-project) · [Car Price Prediction](https://github.com/Mohamedsayed01/car_price) · [AI News](https://github.com/Mohamedsayed01/ai_news) · [Pizza Restaurant](https://github.com/Mohamedsayed01/Pizza-restaurant)
+| **Car Price Prediction (Carvo)** | Predicts fair used-car prices in Egypt with an XGBoost model, plus user accounts and prediction history | Flask, XGBoost, SQLite | [Repo](https://github.com/Mohamedsayed01/car_price) |
+| **AI News Aggregator (SnapNews)** | Pulls live articles from multiple RSS feeds and uses Gemini to summarize and research stories | Flask, Gemini, RSS | [Repo](https://github.com/Mohamedsayed01/ai_news) |
+| **Smart Pizza** | Online pizza ordering platform with cart, promo codes, order tracking, an admin dashboard and an AI chatbot | Flask, SQLAlchemy, Gemini | [Repo](https://github.com/Mohamedsayed01/Pizza-restaurant) |
 
 ## 🛠 Skills
 
