@@ -17,11 +17,21 @@ I design, train and deploy end-to-end **Machine Learning and Deep Learning** sys
 
 ## 🔭 Featured work
 
+**AI systems**
 - **[DermaScan](https://github.com/Mohamedsayed01/DermaScan)**: AI-assisted skin screening web app with accounts, prediction history, a Gemini-powered assistant, and a model served on Hugging Face Spaces.
-- **Eye Disease Classification** (graduation project): ResNet50 CNN behind a Flutter mobile app, hosted on Hugging Face. Recognized as the best graduation project in the department.
-- **Pneumonia Detection from Chest X-Rays**: TensorFlow/Keras CNN integrated with a FastAPI backend and a Flutter app.
-- **Face Emotion Classification**: 92%+ accuracy, deployed with FastAPI and Flutter.
+- **[Eye Disease Classification](https://github.com/Mohamedsayed01/eye-detect-app)** (graduation project): ResNet50 CNN behind a Flutter mobile app, hosted on Hugging Face. Recognized as the best graduation project in the department.
+- **[Pneumonia Detection from Chest X-Rays](https://github.com/Mohamedsayed01/X-Ray_Pneumonia)**: TensorFlow/Keras CNN with a FastAPI backend and a Flutter app.
+- **[Skin Disease Classification](https://github.com/Mohamedsayed01/Skin_disease_classification)**: multi-class CNN pipeline for automated skin disease detection.
+- **[Heart Disease Prediction](https://github.com/Mohamedsayed01/Heart_disease)**: evaluated several ML classifiers on clinical data, with a focus on tuning and metrics.
 - **Lung Disease Detection**: over 90% accuracy, delivered as a production model.
+- **Face Emotion Classification**: 92%+ accuracy, deployed with FastAPI and Flutter.
+- **Mental Health Chatbot**, **Recipe Suggestion Chatbot**, **Marshmallow Type Classification**: built with TensorFlow/PyTorch, FastAPI and Flutter.
+
+**Other projects**
+- **[Mini RAG Project](https://github.com/Mohamedsayed01/mini-Rag-project)**
+- **[Car Price Prediction](https://github.com/Mohamedsayed01/car_price)**
+- **[AI News](https://github.com/Mohamedsayed01/ai_news)**
+- **[Pizza Restaurant](https://github.com/Mohamedsayed01/Pizza-restaurant)**
 
 ## 🛠 Tech stack
 
